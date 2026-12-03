@@ -1976,6 +1976,7 @@ be
 * [Bread WandB Viewer](https://github.com/Bread-Technologies/bread_wandb_viewer_extension) - A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI and keeping data private.
 * [Cortexa](https://automata-index.vercel.app) - Free, open-access search engine for robotics, ML, and AI research papers (arXiv, MDPI, IEEE OA).
 * [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Open-source tool to curate and label computer vision datasets.
+* [CloudGPU GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) - Free, no-signup VRAM estimator for 100 LLMs covering model weights, KV cache (including FP8 KV), runtime overhead, and LoRA/QLoRA/full fine-tuning multipliers, with per-model pages and matching GPU rental options (per-minute billing).
 <a name="books"></a>
 ## Books
 
