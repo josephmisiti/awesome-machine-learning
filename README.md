@@ -193,6 +193,7 @@ Further resources:
 <!-- /MarkdownTOC -->
 
 <a name="apl"></a>
+* [AgentStack](https://agents.techuis.nl) - Open directory and testing ground for autonomous AI agents and MCP servers.
 ## APL
 
 <a name="apl-general-purpose-machine-learning"></a>
