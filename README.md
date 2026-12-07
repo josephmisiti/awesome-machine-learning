@@ -1976,6 +1976,7 @@ be
 * [Bread WandB Viewer](https://github.com/Bread-Technologies/bread_wandb_viewer_extension) - A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI and keeping data private.
 * [Cortexa](https://automata-index.vercel.app) - Free, open-access search engine for robotics, ML, and AI research papers (arXiv, MDPI, IEEE OA).
 * [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Open-source tool to curate and label computer vision datasets.
+* [SpontAlign-Autoresearch](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
 <a name="books"></a>
 ## Books
 
