@@ -185,6 +185,7 @@ Further resources:
 - [Educational Tools](#tools-educational-tools)
 - [Neural Networks](#tools-neural-networks)
 - [Misc](#tools-misc)
+- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
 
 
 
