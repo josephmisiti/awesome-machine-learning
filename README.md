@@ -1192,6 +1192,7 @@ be
 * [yasbd-lib](https://github.com/speedyk-005/yasbd-lib) - High-accuracy, rule-based sentence boundary detector (SBD) with drop-in pysbd adapter, streaming APIs, CLI, and a spaCy component across 39+ languages.
 * [SlopTotal](https://github.com/pablocaeg/sloptotal) - Self-hosted detector for AI-generated text that combines 23 open detectors (transformer classifiers, Binoculars, Fast-DetectGPT, statistical tests) into one calibrated score.
 * [Lipi](https://github.com/A35-777/lipi) - Offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized) and English, with Python and JS/TS SDKs.
+* [autofit2](https://github.com/neospe/autofit2) - Few-shot text classification with sentence-transformers: contrastive fine-tuning, shortcut-word detection, model cards with bias evaluation, ONNX export and serving.
 
 <a name="python-general-purpose-machine-learning"></a>
 #### General-Purpose Machine Learning
