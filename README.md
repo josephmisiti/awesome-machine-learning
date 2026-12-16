@@ -1997,6 +1997,8 @@ be
 * [Pollinations.AI](https://pollinations.ai) - Free, no-signup APIs for text, image, and audio generation with no API keys required. Offers OpenAI-compatible interfaces and React hooks for easy integration.
 * [Model Zoo](https://modelzoo.co/) - Discover open source deep learning code and pretrained models.
 
+* [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) - Free, open-source macOS GUI for managing Tart VMs on Apple Silicon: isolated Linux desktops where AI coding agents can run, break, and rebuild sandboxes in seconds, with one-click templates.
+
 ## Credits
 
 * Some of the python libraries were cut-and-pasted from [vinta](https://github.com/vinta/awesome-python)
