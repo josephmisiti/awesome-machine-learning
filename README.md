@@ -1919,6 +1919,7 @@ be
 #### Neural Networks
 * [layer](https://github.com/cloudkj/layer) - Neural network inference from the command line
 * [BESSER Neural Network Editor](https://editor.besser-pearl.org) - Browser-based visual editor for designing neural networks and automatically generating PyTorch and TensorFlow code.
+* [frugl](https://github.com/ambujone/frugl) - A programming language and compiler for building LLMs. It plans training memory before the run and trains small models on Apple Silicon, CPU and CUDA.
 
 <a name="tools-misc"></a>
 #### Misc
