@@ -1603,6 +1603,7 @@ be
 <a name="python-development tools"></a>
 #### Development Tools 
 * [CodeFlash.AI](https://www.codeflash.ai/) – CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+* [agentest](https://github.com/srpadmanabhuni/agentest) - Apache-2.0 pytest plugin and CLI that tests what an AI agent actually did, offline and deterministically, from its recorded OpenTelemetry traces, with no LLM as a judge.
 
 <a name="ruby"></a>
 ## Ruby
