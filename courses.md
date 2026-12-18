@@ -15,6 +15,7 @@ The following is a list of free or paid online courses on machine learning, stat
 * [fast.ai](https://www.fast.ai/) - deep learning MOOC
 * [Full-Stack Deep Learning](https://fullstackdeeplearning.com/) 
 * [Amazon's MLU-Explain](https://mlu-explain.github.io/) - Visual, Interactive Explanations of Core Machine Learning Concepts
+* [SeeingML](https://seeingml.com/) - Interactive visual guides and browser labs covering core ML, deep learning, Transformers, and local LLM systems - free
 * [Machine Learning Specialization (University of Washington)](https://www.coursera.org/specializations/machine-learning) - Courses: Machine Learning Foundations: A Case Study Approach, Machine Learning: Regression, Machine Learning: Classification, Machine Learning: Clustering & Retrieval, Machine Learning: Recommender Systems & Dimensionality Reduction,Machine Learning Capstone: An Intelligent Application with Deep Learning; free
 * [Machine Learning Course (2014-15 session) (by Nando de Freitas, University of Oxford)](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/) - Lecture slides and video recordings.
 * [Learning from Data (by Yaser S. Abu-Mostafa, Caltech)](http://www.work.caltech.edu/telecourse.html) - Lecture videos available
