@@ -1984,6 +1984,7 @@ be
 * [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Open-source tool to curate and label computer vision datasets.
 * [SpontAlign-Autoresearch](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
 * [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production: an LLM judge checks every conversation against plain-English rules, failures become eval datasets, and experiments run as a CI check on pull requests.
+* [Jarbird](https://jarbird.com/compare/) - OpenRouter-compatible `POST /api/v1/chat/completions` meta-router for Anthropic and OpenAI text models that routes non-sensitive prompts across audited relays with OpenRouter fallback (`provider.zdr: true` stays on OpenRouter at 0% beta markup), returning exact `usage.cost` per call.
 <a name="books"></a>
 ## Books
 
