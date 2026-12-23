@@ -6,6 +6,7 @@ Blogs/Podcasts
 * [Freecodecamp articles](https://www.freecodecamp.org/news/tag/machine-learning/)
 * [Fennel Blog](https://fennel.ai/blog/)
 * [Paper Notes](https://en.papernotes.org/) - Structured reading notes on top-tier AI and machine learning conference papers (CVPR, NeurIPS, ICML, ICLR, ACL, ICCV, AAAI).
+* [PastAGI](https://pastagi.com) - AI engineering blog with honest audits: GPU market math, serving-cost teardowns, and benchmark skepticism for builders.
 
 Podcasts
 --------
