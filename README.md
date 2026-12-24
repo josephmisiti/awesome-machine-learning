@@ -1984,6 +1984,7 @@ be
 * [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Open-source tool to curate and label computer vision datasets.
 * [SpontAlign-Autoresearch](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
 * [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production: an LLM judge checks every conversation against plain-English rules, failures become eval datasets, and experiments run as a CI check on pull requests.
+* [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed offline Python 3.10+ CLI and zero-egress stdio MCP server for deterministic release-evidence verification: symlink-safe SHA-256/Ed25519 artifact manifests, exact-decimal .NET vs SQL Server rounding tie-outs on CSV/TSV/JSON batches, and multiset duplicate-row reconciliation.
 <a name="books"></a>
 ## Books
 
