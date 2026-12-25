@@ -1667,6 +1667,7 @@ be
 * [candle](https://github.com/huggingface/candle) - Candle is a minimalist ML framework for Rust with a focus on performance (including GPU support) and ease of use.
 * [linfa](https://github.com/rust-ml/linfa) - `linfa` aims to provide a comprehensive toolkit to build Machine Learning applications with Rust
 * [delta](https://github.com/delta-rs/delta) - An open source machine learning framework in Rust Δ
+* [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust 2021 neuro-symbolic safety envelope verifier (288.9 ns/op) and QUBO benchmark with C-ABI FFI and ROS 2 wrapper under the MIT license.
 
 #### Deep Learning
 
