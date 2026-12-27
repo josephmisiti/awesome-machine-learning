@@ -1389,6 +1389,7 @@ be
 * [aidflow](https://github.com/aigensys-labs/aidflow) - Pipeline-first framework for building reproducible, audit-ready production credit scorecards in regulated finance (banking, insurance, fintech). One call — or an interactive UI — drives the whole pipeline (stabilize, WOE-encode, train an ensemble, promote a champion) and exports a self-contained scoring artifact with full feature lineage and SHAP for regulatory review.
 * [dashAI](https://github.com/DashAISoftware/dashAI) - Graphical app that runs locally to train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code.
 * [splytters](https://github.com/gxlarson/splytters) - Python library for embedding-based adversarial, overlap, and distribution-balanced train/test splits (31 splitters and 50 difficulty sorters) with a scikit-learn-compatible API for text, image, audio, and tabular data. Interactive demo at [splytters.com](https://splytters.com) and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
+* [pdll](https://github.com/Karim-53/pdll) - scikit-learn compatible meta-learner that boosts tabular classifiers by learning from pairs of points — turns multiclass into a binary 'same or different?' task.
 
 <a name="python-data-analysis--data-visualization"></a>
 #### Data Analysis / Data Visualization
