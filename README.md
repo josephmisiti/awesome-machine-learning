@@ -1531,6 +1531,7 @@ be
 * [HypercubeWTF](https://github.com/dliptak001/HypercubeWTF) - Frozen hypercube reservoir for static fields (synthetic-time orbit + thin CNN readout). Sibling of HypercubeESN.
 * [HypercubeCascade](https://github.com/dliptak001/HypercubeCascade) - Etalon transit then WTF orbit on one cube, then a thin HypercubeCNN readout.
 * [HypercubeHopfield](https://github.com/dliptak001/HypercubeHopfield) - Modern Hopfield associative memory on a hypercube graph with sparse local-attention retrieval (C++23 + Python).
+* [TensorForge](https://github.com/amlakbekaluachule/tensorforge) - Reverse-mode autodiff and neural network framework built from scratch in Python (NumPy only), with second-order derivatives (Hessians and Hessian-vector products) and a Transformer language model. Gradients are verified against finite differences.
 
 
 <a name="python-spiking-neural-networks"></a>
