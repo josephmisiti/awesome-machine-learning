@@ -50,6 +50,8 @@ The following is a list of free or paid online courses on machine learning, stat
 * [In-depth introduction to machine learning in 15 hours of expert videos (by Prof. Trevor Hastie, Prof. Rob Tibshirani, Stanford)](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/) - free
 * [Data Scientist in Python (Dataquest)](https://www.dataquest.io/path/data-scientist/) - free and $
 * [AI Expert Roadmap - Roadmap to becoming an Artificial Intelligence Expert](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) - free
+* [AI Engineer Roadmap 2027](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) - Build a support assistant and evaluate retrieval, answer quality and latency on saved runs - free
+* [ML Engineer Roadmap 2027](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md) - Reconstruct customer histories and compare churn predictions with a recency baseline under a fixed call budget - free
 * [Semi-Supervised Deep Learning with GANs for Melanoma Detection](https://www.manning.com/liveproject/semi-supervised-deep-learning-with-gans-for-melanoma-detection) - $
 * [Interpretable AI](https://www.manning.com/books/interpretable-ai) - $
 * [Deploying a Deep Learning Model on Web and Mobile Applications Using TensorFlow](https://www.manning.com/liveproject/deploying-a-deep-learning-model-on-web-and-mobile-applications-using-tensorflow) - $ Hands-on project
