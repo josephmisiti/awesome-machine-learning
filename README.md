@@ -1532,6 +1532,7 @@ be
 * [HypercubeCascade](https://github.com/dliptak001/HypercubeCascade) - Etalon transit then WTF orbit on one cube, then a thin HypercubeCNN readout.
 * [HypercubeHopfield](https://github.com/dliptak001/HypercubeHopfield) - Modern Hopfield associative memory on a hypercube graph with sparse local-attention retrieval (C++23 + Python).
 * [TensorForge](https://github.com/amlakbekaluachule/tensorforge) - Reverse-mode autodiff and neural network framework built from scratch in Python (NumPy only), with second-order derivatives (Hessians and Hessian-vector products) and a Transformer language model. Gradients are verified against finite differences.
+* [tiny-ml](https://github.com/anxkhn/tiny-ml) - 64 standalone ultra-compressed ML and AI models in 67,896 bytes combined (weights included, 47 under 1 KB) in printable ASCII Python and NumPy across vision, image restoration, diffusion, flow matching, CLIP, YOLO, U-Net, Mamba, Transformers, audio, astronomy, and RL, with an interactive browser explorer at [labs.anaskhan.me/tiny-ml](https://labs.anaskhan.me/tiny-ml/).
 
 
 <a name="python-spiking-neural-networks"></a>
