@@ -83,6 +83,8 @@ Data Science / Statistics
 * https://www.nbshare.io/notebooks/data-science/
 * https://www.blog.trainindata.com/
 
+* [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering blog covering LLM launches, fine-tuning empirical studies, open-source developer tools, and 140 original deep-research benchmarks.
+
 Math
 ----
 
