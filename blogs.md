@@ -33,6 +33,7 @@ Newsletters
 * [BuzzRobot AI Newsletter](https://buzzrobot.substack.com/). Exclusive talks by top researchers on cutting-edge artificial intelligence papers.
 * [Air Around AI](https://airaroundai.substack.com/). Air Around AI is a weekly newsletter of the top news, best tutorials, product launches and super tips on AI, for leaders and changemakers.
 * [The AI Engineer](https://theaiengineer.substack.com). Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
+* [devdigest](https://devdigest.io/?ref=awesome-machine-learning). A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.
 
 Practice Questions
 -----------
