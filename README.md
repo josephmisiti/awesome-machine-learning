@@ -1391,7 +1391,7 @@ be
 * [splytters](https://github.com/gxlarson/splytters) - Python library for embedding-based adversarial, overlap, and distribution-balanced train/test splits (31 splitters and 50 difficulty sorters) with a scikit-learn-compatible API for text, image, audio, and tabular data. Interactive demo at [splytters.com](https://splytters.com) and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
 * [pdll](https://github.com/Karim-53/pdll) - scikit-learn compatible meta-learner that boosts tabular classifiers by learning from pairs of points — turns multiclass into a binary 'same or different?' task.
 
-* [AutoXGBoost](https://github.com/esploro-group/autoxgb) -> AutoML for financial tabular data built around XGBoost: walk-forward validation, credit and fraud templates, SHAP explanations and model cards.
+* [AutoXGBoost](https://github.com/esploro-group/autoxgb) - AutoML for financial tabular data built around XGBoost: walk-forward validation, credit and fraud templates, SHAP explanations and model cards.
 
 <a name="python-data-analysis--data-visualization"></a>
 #### Data Analysis / Data Visualization
