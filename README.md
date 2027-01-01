@@ -1247,7 +1247,7 @@ be
 * [Neurolink](https://github.com/juspay/neurolink) - Enterprise-grade LLM integration framework for building production-ready AI applications with built-in hallucination prevention, RAG, and MCP support.
 * [NuPIC](https://github.com/numenta/nupic) - Numenta Platform for Intelligent Computing.
 * [Pylearn2](https://github.com/lisa-lab/pylearn2) - A Machine Learning library based on [Theano](https://github.com/Theano/Theano). **[Deprecated]**
-* [keras](https://github.com/keras-team/keras) - High-level neural networks frontend for [TensorFlow](https://github.com/tensorflow/tensorflow), [CNTK](https://github.com/Microsoft/CNTK) and [Theano](https://github.com/Theano/Theano).
+* [Keras](https://github.com/keras-team/keras) - A multi-backend deep learning framework supporting [TensorFlow](https://github.com/tensorflow/tensorflow), [JAX](https://github.com/jax-ml/jax), and [PyTorch](https://github.com/pytorch/pytorch), with [OpenVINO](https://github.com/openvinotoolkit/openvino) support for inference only.
 * [Lasagne](https://github.com/Lasagne/Lasagne) - Lightweight library to build and train neural networks in Theano.
 * [hebel](https://github.com/hannes-brt/hebel) - GPU-Accelerated Deep Learning Library in Python. **[Deprecated]**
 * [Chainer](https://github.com/chainer/chainer) - Flexible neural network framework.
