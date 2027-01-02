@@ -1986,6 +1986,7 @@ be
 * [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Open-source tool to curate and label computer vision datasets.
 * [SpontAlign-Autoresearch](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
 * [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production: an LLM judge checks every conversation against plain-English rules, failures become eval datasets, and experiments run as a CI check on pull requests.
+* [Sumlator Open Web Datasets](https://github.com/sumlator/sumlator-open-datasets) - 44 CC BY 4.0 ZSTD Parquet and CSV datasets (CERN Zenodo Concept DOI 10.5281/zenodo.25889301) covering 19.5M+ multi-source website rankings across 9 sources and 238 countries, 9.0M+ deep-crawled web stacks (50,000+ tracked technologies), AI crawler robots.txt and /llms.txt adoption, CrUX Core Web Vitals, and HTTP/TLS/DNS security telemetry, with 15 reproducible Kaggle/Colab notebooks and DuckDB SQL recipes.
 <a name="books"></a>
 ## Books
 
